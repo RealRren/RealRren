@@ -13,6 +13,10 @@
   <img src="https://img.shields.io/github/followers/RealRren?label=FOLLOWERS&style=flat-square&color=00ff41&labelColor=000000" alt="followers"/>
 </p>
 
+<p align="center">
+  <a href="https://realrren.github.io"><img src="https://github.com/RealRren/RealRren/raw/main/assets/btn-portfolio.svg" height="40" alt="portfolio website: realrren.github.io"/></a>
+</p>
+
 ---
 
 <p align="center">
@@ -73,7 +77,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RealRren/RealRren/tree/main/showcase"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO_%E2%86%92-000000?style=for-the-badge&logo=googlechrome&logoColor=00ff41" alt="view portfolio"/></a>
+  <a href="https://realrren.github.io"><img src="https://github.com/RealRren/RealRren/raw/main/assets/btn-portfolio.svg" height="40" alt="portfolio website: realrren.github.io"/></a>
+  &nbsp;
+  <a href="https://github.com/RealRren/RealRren/tree/main/showcase"><img src="https://img.shields.io/badge/SCREENSHOTS_%E2%86%92-000000?style=for-the-badge&logo=github&logoColor=00ff41" height="40" alt="screenshots"/></a>
 </p>
 
 ```diff

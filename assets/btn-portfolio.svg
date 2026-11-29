@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="40" viewBox="0 0 240 40">
+<rect x="1" y="1" width="238" height="38" rx="4" fill="#00ff41" stroke="#00ff41" stroke-width="2"/>
+<g fill="none" stroke="#000" stroke-width="2"><circle cx="25" cy="20" r="10"/><ellipse cx="25" cy="20" rx="4.5" ry="10"/><path d="M15 20 H35"/></g>
+<text x="134" y="25" text-anchor="middle" font-family="'Courier New',monospace" font-weight="bold" font-size="15" letter-spacing="2" fill="#000">PORTFOLIO SITE →</text>
+</svg>

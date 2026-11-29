@@ -4,8 +4,54 @@
 
 ```bash
 root@realrren:~$ ls ./client_work
-> 🌐 pyromax-engineering   fire engineering consultancy website   [ launching Dec 2026 ]
+> 🖥️ nexora-engine         quoting & invoicing app for contractors   [ live · used daily ]
+> 🌐 pyromax-engineering   fire engineering consultancy website      [ launching Dec 2026 ]
 ```
+
+---
+
+### `> ./showcase --app nexora-engine`
+
+<p align="center">
+  <img src="./img/nexora/home-dark-1920.png" width="100%" alt="Nexora Engine home screen, dark theme"/>
+</p>
+
+```diff
++ product ...... quotations · invoices (pro forma, tax, commercial) · delivery notes
++ type ......... Windows desktop app + website · light and dark themes
++ built with ... JavaScript · Electron · Supabase (cloud sync, accounts, plans)
++ output ....... print-ready PDF + Excel export from one editor
++ status ....... live · used daily by an engineering contractor in Sri Lanka
+```
+
+<table>
+  <tr>
+    <td width="50%"><img src="./img/nexora/editor.png" alt="Document editor: items, total lines and live summary"/></td>
+    <td width="50%"><img src="./img/nexora/editor-dark.png" alt="Document editor, dark theme"/></td>
+  </tr>
+  <tr>
+    <td><img src="./img/nexora/library.png" alt="Library of saved documents"/></td>
+    <td><img src="./img/nexora/library-dark.png" alt="Library, dark theme"/></td>
+  </tr>
+</table>
+
+<p align="center"><b>Print output (PDF)</b></p>
+
+<table>
+  <tr>
+    <td width="25%"><img src="./img/nexora/quotation.png" alt="Quotation PDF"/></td>
+    <td width="25%"><img src="./img/nexora/proforma-invoice.png" alt="Pro forma invoice PDF"/></td>
+    <td width="25%"><img src="./img/nexora/tax-invoice.png" alt="Tax invoice PDF"/></td>
+    <td width="25%"><img src="./img/nexora/delivery-note.png" alt="Delivery note PDF"/></td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/RealRren/nexora-engine"><img src="https://img.shields.io/badge/NEXORA_ENGINE_%E2%86%92-000000?style=for-the-badge&logo=github&logoColor=00ff41" alt="Nexora Engine on GitHub"/></a>
+  <a href="https://nexoraengine.xyz"><img src="https://img.shields.io/badge/WEBSITE_%E2%86%92-000000?style=for-the-badge&logo=googlechrome&logoColor=00ff41" alt="nexoraengine.xyz"/></a>
+</p>
+
+<sub>All screenshots use demo data.</sub>
 
 ---
 

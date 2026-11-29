@@ -73,7 +73,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RealRren/RealRren/tree/main/showcase"><img src="https://img.shields.io/badge/VIEW_CLIENT_WORK_%E2%86%92-000000?style=for-the-badge&logo=googlechrome&logoColor=00ff41" alt="view client work"/></a>
+  <a href="https://github.com/RealRren/RealRren/tree/main/showcase"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO_%E2%86%92-000000?style=for-the-badge&logo=googlechrome&logoColor=00ff41" alt="view portfolio"/></a>
 </p>
 
 ```diff

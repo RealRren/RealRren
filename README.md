@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/RealRren">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+Initializing+RealRren...;%3E+Game+Dev+%7C+Godot+%2B+Unreal+Engine;%3E+Minecraft+Modder+%7C+Forge+%2B+Java;%3E+Mobile+App+Developer;%3E+Desktop+App+Developer;%3E+Web+Designer+%7C+Client+Websites;%3E+Building+in+stealth+mode...+%F0%9F%94%92" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+Initializing+Chandima+Himal...;%3E+Game+Dev+%7C+Godot+%2B+Unreal+Engine;%3E+Minecraft+Modder+%7C+Forge+%2B+Java;%3E+Mobile+App+Developer;%3E+Desktop+App+Developer;%3E+Web+Designer+%7C+Client+Websites;%3E+Building+in+stealth+mode...+%F0%9F%94%92" alt="Typing SVG" />
   </a>
 </p>
 

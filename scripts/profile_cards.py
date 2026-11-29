@@ -26,7 +26,7 @@ def fade(i, step=0.06):
 W = 820
 rows = []   # (kind, payload)
 rows += [("cmd", "whoami"),
-         ("kv", ("RealRren", "software developer")),
+         ("kv", ("Chandima Himal", "aka RealRren · software developer")),
          ("txt", "building desktop apps, mobile apps, websites, games & Minecraft mods"),
          ("kv", ("role", "Lead @ Arcline Studios")),
          ("kv", ("location", "Sri Lanka 🇱🇰")),

@@ -289,7 +289,7 @@ hud = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{HW}" height="{HH}" vie
 <rect x="44" y="34" width="132" height="148" fill="none" stroke="#00ff41" stroke-opacity=".5"/>
 {avatar}
 <text class="h" x="110" y="26" text-anchor="middle">PLAYER 1</text>
-<text class="s" x="110" y="200" text-anchor="middle">RealRren</text>
+<text class="s" x="110" y="200" text-anchor="middle">Chandima Himal</text>
 <text class="h" x="{BX}" y="30">CLASS: GAMES · MODS · APPS · WEB</text>
 <text class="h" x="{BX+BW}" y="30" text-anchor="end">LVL {level}<animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></text>
 {''.join(rows)}

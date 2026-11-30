@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/RealRren">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+Initializing+Chandima+Himal...;%3E+Game+Dev+%7C+Godot+%2B+Unreal+Engine;%3E+Minecraft+Modder+%7C+Forge+%2B+Java;%3E+Mobile+App+Developer;%3E+Desktop+App+Developer;%3E+Web+Designer+%7C+Client+Websites;%3E+Building+in+stealth+mode...+%F0%9F%94%92" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+Initializing+Chandima+Himal...;%3E+Game+Dev+%7C+Godot%2C+Unreal+%2B+Minecraft+mods;%3E+Mobile+App+Developer;%3E+Desktop+App+Developer;%3E+Web+Designer+%7C+Client+Websites;%3E+Building+in+stealth+mode...+%F0%9F%94%92" alt="Typing SVG" />
   </a>
 </p>
 
@@ -32,7 +32,7 @@
 ---
 
 <p align="center">
-  <img src="https://github.com/RealRren/RealRren/raw/main/assets/whoami.svg" width="95%" alt="whoami: RealRren, software developer building desktop apps, mobile apps, websites, games and Minecraft mods. Lead at Arcline Studios, Sri Lanka."/>
+  <img src="https://github.com/RealRren/RealRren/raw/main/assets/whoami.svg" width="95%" alt="whoami: RealRren, software developer building desktop apps, mobile apps, websites and games. Lead at Arcline Studios, Sri Lanka."/>
 </p>
 
 ---
@@ -83,9 +83,8 @@
 ```diff
 + [ACTIVE]      Nexora Engine ........ contractor quoting & invoicing for Windows
 + [ACTIVE]      Mobile apps .......... React Native + Supabase
-+ [ACTIVE]      Minecraft mods ....... Adaptive Zombie Survival (Forge 1.20.1)
 + [ACTIVE]      Client websites ...... Pyromax Engineering (launching Dec 2026)
-+ [ACTIVE]      Games ................ Godot & Unreal projects in development
++ [ACTIVE]      Games & mods ......... Godot & Unreal games + Adaptive Zombie Survival (Forge)
 - [CLASSIFIED]  more coming soon...   access level insufficient 🔒
 ```
 
@@ -154,7 +153,7 @@ motto:            "it works on my machine" → ships it anyway
 ### `> ./contact --open`
 
 <p align="center">
-  <img src="https://github.com/RealRren/RealRren/raw/main/assets/contact.svg" width="95%" alt="contact: open for freelance work, websites, mobile apps, desktop apps, games and Minecraft mods, email studiosarcline2@gmail.com"/>
+  <img src="https://github.com/RealRren/RealRren/raw/main/assets/contact.svg" width="95%" alt="contact: open for freelance work, websites, mobile apps, desktop apps, games and mods, email studiosarcline2@gmail.com"/>
 </p>
 
 <p align="center">

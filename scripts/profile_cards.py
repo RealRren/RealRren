@@ -27,13 +27,12 @@ W = 820
 rows = []   # (kind, payload)
 rows += [("cmd", "whoami"),
          ("kv", ("Chandima Himal", "aka RealRren · software developer")),
-         ("txt", "building desktop apps, mobile apps, websites, games & Minecraft mods"),
+         ("txt", "building desktop apps, mobile apps, websites and games"),
          ("kv", ("role", "Lead @ Arcline Studios")),
          ("kv", ("location", "Sri Lanka 🇱🇰")),
          ("gap", None),
          ("cmd", "cat skills.txt")]
-skills = [(10, "Game Dev", "Godot (GDScript) · Unreal Engine (C++)"),
-          (9, "Minecraft Mods", "Forge 1.20.1 · Java 17 · server-side AI mods"),
+skills = [(10, "Games & Mods", "Godot · Unreal (C++) · Minecraft Forge mods (Java)"),
           (9, "Mobile Apps", "React Native · Expo · Supabase"),
           (9, "Desktop Apps", "Tauri (Rust + TS) · Electron"),
           (9, "Web Design", "client websites · HTML/CSS/JS · Cloudflare Pages")]

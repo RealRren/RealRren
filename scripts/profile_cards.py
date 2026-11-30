@@ -84,7 +84,7 @@ areas = [("🎮", "/game_dev", ["Godot · Unreal Engine", "Minecraft Forge", "GD
           "gameplay systems, AI, survival & zombie games, Minecraft mods"),
          ("📱", "/mobile_apps", ["React Native · Expo", "TypeScript · Supabase"],
           "cross-platform apps for Android & iOS"),
-         ("🖥", "/desktop_apps", ["Tauri · Electron", "Rust · TypeScript · JS"],
+         ("💻", "/desktop_apps", ["Tauri · Electron", "Rust · TypeScript · JS"],
           "fast native tools that work online & offline"),
          ("🌐", "/web_design", ["HTML · CSS · JS", "Cloudflare Pages"],
           "fast, responsive websites for businesses")]

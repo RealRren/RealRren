@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="270" height="50" viewBox="0 0 270 50">
-<defs><filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="4"/></filter></defs>
-<style>.glow{animation:p 1.8s ease-in-out infinite}@keyframes p{50%{opacity:.2}}.ar{animation:a 1.2s ease-in-out infinite}@keyframes a{50%{transform:translateX(5px)}}</style>
-<rect class="glow" x="6" y="6" width="258" height="38" rx="19" fill="#ffffff" filter="url(#g)"/>
-<rect x="6" y="6" width="258" height="38" rx="19" fill="#ffffff"/>
-<g fill="none" stroke="#00a82b" stroke-width="2"><circle cx="31" cy="25" r="9"/><ellipse cx="31" cy="25" rx="4" ry="9"/><path d="M22 25H40"/></g>
-<text x="140" y="30.5" text-anchor="middle" font-family="'Courier New',monospace" font-weight="bold" font-size="16" letter-spacing="2" fill="#000">PORTFOLIO SITE</text>
-<text class="ar" x="236" y="31" text-anchor="middle" font-family="'Courier New',monospace" font-weight="bold" font-size="18" fill="#00a82b">→</text>
-</svg>

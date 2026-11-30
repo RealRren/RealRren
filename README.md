@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://realrren.github.io"><img src="https://github.com/RealRren/RealRren/raw/main/assets/btn-portfolio.svg?v=2" height="48" alt="portfolio website: realrren.github.io"/></a>
+  <a href="https://realrren.github.io"><img src="https://github.com/RealRren/RealRren/raw/main/assets/btn-portfolio-white.svg" height="48" alt="portfolio website: realrren.github.io"/></a>
 </p>
 
 ---
@@ -77,7 +77,7 @@
 </p>
 
 <p align="center">
-  <a href="https://realrren.github.io"><img src="https://github.com/RealRren/RealRren/raw/main/assets/btn-portfolio.svg?v=2" height="48" alt="portfolio website: realrren.github.io"/></a>
+  <a href="https://realrren.github.io"><img src="https://github.com/RealRren/RealRren/raw/main/assets/btn-portfolio-white.svg" height="48" alt="portfolio website: realrren.github.io"/></a>
 </p>
 
 ```diff

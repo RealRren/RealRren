@@ -245,8 +245,8 @@ bars = [
 HW, HH = 820, 210
 BX, BW = 250, 440
 parts = []
-# pixel R avatar
-R = ["111110", "110011", "110011", "111110", "111100", "110110", "110011"]
+# pixel C avatar (Chandima)
+R = ["011110", "110011", "110000", "110000", "110000", "110011", "011110"]
 px = 16
 for r, row in enumerate(R):
     for c, ch in enumerate(row):

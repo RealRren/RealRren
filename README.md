@@ -37,14 +37,6 @@
 
 ---
 
-### `> ls ./focus_areas/`
-
-<p align="center">
-  <img src="https://github.com/RealRren/RealRren/raw/main/assets/focus.svg" width="95%" alt="focus areas: game dev, mobile apps, desktop apps, web design"/>
-</p>
-
----
-
 ### `> tech_stack --list`
 
 <p align="center">
@@ -76,10 +68,6 @@
   <a href="https://github.com/RealRren/nexora-engine-releases"><img src="./assets/card-nexora-releases.svg" width="49%" alt="nexora-engine-releases"/></a>
 </p>
 
-<p align="center">
-  <a href="https://realrren.github.io"><img src="https://github.com/RealRren/RealRren/raw/main/assets/btn-portfolio-neon.svg" height="100" alt="portfolio website: realrren.github.io"/></a>
-</p>
-
 ```diff
 + [ACTIVE]      Nexora Engine ........ contractor quoting & invoicing for Windows
 + [ACTIVE]      Mobile apps .......... React Native + Supabase
@@ -102,14 +90,6 @@
 
 <p align="center">
   <img width="95%" src="https://github.com/RealRren/RealRren/raw/main/assets/activity.svg" alt="activity graph"/>
-</p>
-
----
-
-### `> ./trophies --unlock-all`
-
-<p align="center">
-  <img src="https://github.com/RealRren/RealRren/raw/main/assets/trophies.svg" alt="trophies"/>
 </p>
 
 ---
@@ -160,14 +140,4 @@ motto:            "it works on my machine" → ships it anyway
   <a href="mailto:studiosarcline2@gmail.com"><img src="https://github.com/RealRren/RealRren/raw/main/assets/btn-email.svg" height="40" alt="email me"/></a>
   &nbsp;
   <img src="https://github.com/RealRren/RealRren/raw/main/assets/btn-freelance.svg" height="40" alt="open for freelance"/>
-</p>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=00FF41&center=true&vCenter=true&width=500&lines=%3E+connection+terminated.;%3E+thanks+for+visiting+%F0%9F%91%BE" alt="outro"/>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b0f,100:00ff41&height=120&section=footer" width="100%" alt="footer"/>
 </p>

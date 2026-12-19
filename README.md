@@ -61,23 +61,6 @@
 
 ---
 
-### `> cat ./featured_project.log`
-
-<p align="center">
-  <a href="https://github.com/RealRren/nexora-engine"><img src="./assets/card-nexora-engine.svg" width="49%" alt="nexora-engine"/></a>
-  <a href="https://github.com/RealRren/nexora-engine-releases"><img src="./assets/card-nexora-releases.svg" width="49%" alt="nexora-engine-releases"/></a>
-</p>
-
-```diff
-+ [ACTIVE]      Nexora Engine ........ contractor quoting & invoicing for Windows
-+ [ACTIVE]      Mobile apps .......... React Native + Supabase
-+ [ACTIVE]      Client websites ...... Pyromax Engineering (launching Dec 2026)
-+ [ACTIVE]      Games & mods ......... Godot & Unreal games + Adaptive Zombie Survival (Forge)
-- [CLASSIFIED]  more coming soon...   access level insufficient 🔒
-```
-
----
-
 ### `> system_stats --user RealRren`
 
 <p align="center">

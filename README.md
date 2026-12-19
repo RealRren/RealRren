@@ -51,11 +51,9 @@
   <img src="https://img.shields.io/badge/GDScript-000000?style=for-the-badge&logo=godotengine&logoColor=00ff41" />
   <img src="https://img.shields.io/badge/Unreal_Engine-000000?style=for-the-badge&logo=unrealengine&logoColor=00ff41" />
   <img src="https://img.shields.io/badge/Minecraft_Forge-000000?style=for-the-badge&logo=curseforge&logoColor=00ff41" />
-  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=00ff41" />
   <img src="https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo&logoColor=00ff41" />
   <img src="https://img.shields.io/badge/React_Native-000000?style=for-the-badge&logo=react&logoColor=00ff41" />
   <img src="https://img.shields.io/badge/Tauri-000000?style=for-the-badge&logo=tauri&logoColor=00ff41" />
-  <img src="https://img.shields.io/badge/Electron-000000?style=for-the-badge&logo=electron&logoColor=00ff41" />
 </p>
 
 ---

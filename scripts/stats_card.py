@@ -238,7 +238,7 @@ pr_goal = _next_rank_goal(merged_prs, [1, 5, 20, 50, 100, 200, 500, 1000])
 streak_goal = max(longest, 30)
 bars = [
     ("HP", "streak", current, streak_goal, f"{current} / {streak_goal} days", "#00ff41", False),
-    ("XP", f"to LVL {level+1}", totals["all"] - lvl_lo, lvl_hi - lvl_lo, f"{fmt(totals['all'])} / {fmt(lvl_hi)}", "#00ff41", True),
+    ("XP", f"to LVL {level+1}", totals["all"] - lvl_lo, lvl_hi - lvl_lo, f"{fmt(totals['all'] - lvl_lo)} / {fmt(lvl_hi - lvl_lo)}", "#00ff41", True),
     ("MP", "merged PRs", merged_prs, pr_goal, f"{merged_prs} / {pr_goal}", "#9dffb0", False),
 ]
 
@@ -302,9 +302,9 @@ print("hud: LVL", level, [(b[0], b[2], b[3]) for b in bars])
 
 
 # ---------------------------------------------------------------------------
-# Activity graph (assets/activity.svg): last 31 days, drawn in-repo so it does
+# Activity graph (assets/activity.svg): last 30 days, drawn in-repo so it does
 # not depend on an outside graph service.
-span = dates[-31:]
+span = dates[-30:]
 vals = [days[d] for d in span]
 AW, AH = 820, 300
 L_, R_, T_, B_ = 56, 24, 58, 50
@@ -345,7 +345,7 @@ act = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{AW}" height="{AH}" vie
 .s{{font:11px 'Courier New',monospace;fill:#3f8f50}}
 </style>
 <rect x="0.75" y="0.75" width="{AW-1.5}" height="{AH-1.5}" rx="8" fill="#000" stroke="#00ff41" stroke-width="1.5"/>
-<text class="t" x="24" y="32">root@realrren:~$ ./activity --last 31d</text>
+<text class="t" x="24" y="32">root@realrren:~$ ./activity --last 30d</text>
 <text class="s" x="{AW-24}" y="32" text-anchor="end">{fmt(sum(vals))} contributions</text>
 {''.join(grid)}
 <g clip-path="url(#reveal)"><path d="{area}" fill="url(#ag)"/></g>
@@ -356,4 +356,4 @@ act = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{AW}" height="{AH}" vie
 </svg>"""
 with open("assets/activity.svg", "w", encoding="utf-8") as f:
     f.write(act)
-print("activity: 31d total", sum(vals), "peak", vals[peak_i])
+print("activity: 30d total", sum(vals), "peak", vals[peak_i])

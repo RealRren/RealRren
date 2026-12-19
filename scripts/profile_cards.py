@@ -29,7 +29,7 @@ rows += [("cmd", "whoami"),
          ("kv", ("Chandima Himal", "aka RealRren · software developer")),
          ("txt", "building desktop apps, mobile apps, websites and games"),
          ("kv", ("role", "Lead @ Arcline Studios")),
-         ("kv", ("location", "Sri Lanka 🇱🇰")),
+         ("kv", ("location", "Sri Lanka")),
          ("gap", None),
          ("cmd", "cat skills.txt")]
 skills = [(10, "Games & Mods", "Godot · Unreal (C++) · Minecraft Forge mods (Java)"),
@@ -38,12 +38,11 @@ skills = [(10, "Games & Mods", "Godot · Unreal (C++) · Minecraft Forge mods (J
           (9, "Web Design", "client websites · HTML/CSS/JS · Cloudflare Pages")]
 rows += [("skill", s) for s in skills]
 rows += [("gap", None), ("cmd", "ls ./projects")]
-projects = [("🔒", "[CLASSIFIED]", "most projects are private & in active development"),
-            ("📦", "nexora-engine", "quotes, invoices & estimating for contractors"),
+projects = [("📦", "nexora-engine", "quotes, invoices & estimating for contractors"),
             ("⛏", "adaptive-zombie-survival", "Forge mod: zombies that dig, break & pillar to you"),
-            ("🌐", "pyromax-site", "fire engineering consultancy site (launching Dec 2026)")]
+            ("🌐", "pyromax-site", "fire engineering consultancy site (in progress)")]
 rows += [("proj", p) for p in projects]
-rows += [("gap", None), ("cmd", "echo $STATUS"), ("status", "currently compiling something big... stay tuned")]
+rows += [("gap", None), ("cmd", "echo $STATUS"), ("status", "building nexora-engine and a forge zombie mod")]
 
 LH, y, out = 22, 40, []
 for i, (kind, val) in enumerate(rows):

@@ -94,14 +94,6 @@
 
 ---
 
-### `> render --3d contributions.dat`
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" width="95%" alt="3D contribution graph"/>
-</p>
-
----
-
 ### `> ./snake.exe --eat-contributions`
 
 <p align="center">
